@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Chord Trainer</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tonejs/midi"></script>
+
+<style>
+
+body{
+background:#111;
+color:white;
+font-family:Arial;
+text-align:center;
+padding-top:100px;
+}
+
+button{
+font-size:20px;
+padding:10px 30px;
+margin-top:20px;
+}
+
+#chord{
+font-size:70px;
+margin-top:40px;
+}
+
+#lyric{
+font-size:28px;
+margin-top:10px;
+color:#ddd;
+}
+
+#next{
+font-size:18px;
+margin-top:10px;
+color:#888;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Doralice - Treino</h1>
+
+<button onclick="startGame()">PLAY</button>
+
+<br><br>
+
+<label>Velocidade</label>
+
+<input
+type="range"
+min="0.5"
+max="1.5"
+step="0.1"
+value="1"
+oninput="changeSpeed(this.value)"
+>
+
+<span id="speedLabel">1.0x</span>
+
+<div id="status"></div>
+
+<div id="chord">--</div>
+<div id="lyric"></div>
+<div id="next"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
